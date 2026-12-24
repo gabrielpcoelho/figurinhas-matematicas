@@ -1,0 +1,10 @@
+{
+  "name": "figurinhas-matematicas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "dependencies": {
+    "puppeteer": "^25.0.0"
+  }
+}
